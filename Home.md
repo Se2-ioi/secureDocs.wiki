@@ -32,14 +32,14 @@
 
 - [POST] [파일 업로드](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C) 🎨 😸
 - [GET] [파일 다운로드](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C) 🎨 😸
-- [DELETE] [파일 삭제](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C)
-- [GET] [파일 상세 조회](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+- [DELETE] [파일 삭제](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C) 😸
+- [GET] [파일 상세 조회](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) 😸
 
 <br>
 
-- [GET] [내 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EB%82%B4-%ED%8C%8C%EC%9D%BC) 🎨
-- [GET] [공유 받은 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EA%B3%B5%EC%9C%A0-%EB%B0%9B%EC%9D%80-%ED%8C%8C%EC%9D%BC) 🎨
-- [GET] [파일 검색](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B2%80%EC%83%89)
+- [GET] [내 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EB%82%B4-%ED%8C%8C%EC%9D%BC) 😸
+- [GET] [공유 받은 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EA%B3%B5%EC%9C%A0-%EB%B0%9B%EC%9D%80-%ED%8C%8C%EC%9D%BC) 😸
+- [GET] [파일 검색](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B2%80%EC%83%89) 😸
 
 <br>
 
