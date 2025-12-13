@@ -37,8 +37,8 @@
 
 <br>
 
-- [GET] [내 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EB%82%B4-%ED%8C%8C%EC%9D%BC) 😸
-- [GET] [공유 받은 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EA%B3%B5%EC%9C%A0-%EB%B0%9B%EC%9D%80-%ED%8C%8C%EC%9D%BC) 😸
+- [GET] [내 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EB%82%B4-%ED%8C%8C%EC%9D%BC) 🎨 😸
+- [GET] [공유 받은 파일](https://github.com/Se2-ioi/secureDocs/wiki/%EA%B3%B5%EC%9C%A0-%EB%B0%9B%EC%9D%80-%ED%8C%8C%EC%9D%BC) 🎨 😸
 - [GET] [파일 검색](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B2%80%EC%83%89) 
 
 <br>
