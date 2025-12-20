@@ -52,8 +52,8 @@
 ### [공유 관리]
 
 - [POST] [회원 공유](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B3%B5%EC%9C%A0) 😸
-- [PATCH] [회원 공유 설정 변경](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B3%B5%EC%9C%A0-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD) 
-- [DELETE] [회원 공유 해제](https://github.com/Se2-ioi/secureDocs/wiki/%ED%9A%8C%EC%9B%90-%EA%B3%B5%EC%9C%A0-%ED%95%B4%EC%A0%9C)
+- [PATCH] [회원 공유 설정 변경](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EA%B3%B5%EC%9C%A0-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD) 😸
+- [DELETE] [회원 공유 해제](https://github.com/Se2-ioi/secureDocs/wiki/%ED%9A%8C%EC%9B%90-%EA%B3%B5%EC%9C%A0-%ED%95%B4%EC%A0%9C) 😸
 
 <br>
 
