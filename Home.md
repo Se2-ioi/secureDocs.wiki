@@ -57,10 +57,10 @@
 
 <br>
 
-- [POST] [링크 공유](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0)
-- [GET] [링크 다운로드](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
-- [PATCH] [링크 공유 설정 변경](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD)
-- [DELETE] [링크 공유 해제](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0-%ED%95%B4%EC%A0%9C)
+- [POST] [링크 공유](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0) 😸
+- [GET] [링크 다운로드](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C) 😸
+- [PATCH] [링크 공유 설정 변경](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD) 😸
+- [DELETE] [링크 공유 해제](https://github.com/Se2-ioi/secureDocs/wiki/%EB%A7%81%ED%81%AC-%EA%B3%B5%EC%9C%A0-%ED%95%B4%EC%A0%9C) 😸
 
 <hr>
 
