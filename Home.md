@@ -44,7 +44,7 @@
 <br>
 
 - [GET] [휴지통](https://github.com/Se2-ioi/secureDocs/wiki/%ED%9C%B4%EC%A7%80%ED%86%B5) 🎨 😸
-- [POST] [파일 복구](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EA%B5%AC) 
+- [POST] [파일 복구](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EB%B3%B5%EA%B5%AC) 😸 🎨
 - [DELETE] [파일 영구 삭제](https://github.com/Se2-ioi/secureDocs/wiki/%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%E2%80%90-%EC%98%81%EA%B5%AC) 😸 🎨
 
 <hr>
